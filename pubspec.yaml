@@ -32,7 +32,7 @@ flutter:
         package: com.peakysoftware.plugin_wifi_connect
         pluginClass: PluginWifiConnectPlugin
       ios:
-        pluginClass: PluginWifiConnectPlugin
+        pluginClass: SwiftPluginWifiConnectPlugin
 
   # To add assets to your plugin package, add an assets section, like this:
   # assets:
